@@ -1,0 +1,8 @@
+{
+    "Maps": [
+        "TestMap",
+        "GrasslandMap",
+        "DesertMap",
+        "MountainMap"
+    ]
+}

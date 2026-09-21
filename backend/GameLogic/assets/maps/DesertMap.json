@@ -1,0 +1,15 @@
+{
+    "name": "Desert Map",
+    "matrix":[
+        ["Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert"],
+        ["Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert"],
+        ["Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert"],
+        ["Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert"],
+        ["Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert"],
+        ["Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert"],
+        ["Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert"],
+        ["Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert"],
+        ["Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert"],
+        ["Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert", "Desert"]
+    ]
+}
